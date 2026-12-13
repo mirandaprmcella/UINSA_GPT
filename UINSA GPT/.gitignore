@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw PDFs & model weights
+data/raw/pdfs/*.pdf
+models/*
+
+# Vector database
+chroma_db/
+
+# OS & temporary cache files
+.DS_Store
+Thumbs.db
+desktop.ini

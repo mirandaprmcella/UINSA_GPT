@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+lxml
+playwright
+pdfplumber
+pymupdf
+pandas
+tqdm
+ipykernel
+jupyter

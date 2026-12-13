@@ -1,0 +1,4 @@
+question,jawaban,bukti,pilihan,benar,retrieval_hit,keyakinan
+Apa kepanjangan dari UINSA?,motto UIN Sunan Ampel,sebagaimana motto UIN Sunan Ampel.,,True,True,0.93
+UIN Sunan Ampel berlokasi di kota apa?,Kota Surabaya,UIN Sunan Ampel Surabaya beroperasi di dua lokasi kampus utama di Kota Surabaya:,,True,True,0.95
+UINSA berada di kota ... A. Malang B. Surabaya C. Semarang D. Yogyakarta,Kota Surabaya,Dan berpeluang menikmati suasana kehidupan di kota besar kedua di Indonesia dengan lokasi kampus yang sangat strategis di Kota Surabaya.,B,True,,0.96

@@ -1,0 +1,6 @@
+{
+  "project_root": "/content/drive/MyDrive/UINSA_GPT/UINSA GPT",
+  "chunks_path": "data/processed/chunks_uinsa.jsonl",
+  "tokenizer_path": "models/wordpiece_tokenizer.json",
+  "model_path": "models/uinsabert_qa.pt"
+}
